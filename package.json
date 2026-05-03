@@ -17,6 +17,6 @@
   },
   "homepage": "https://github.com/vrdhoke/faas#readme",
   "dependencies": {
-    "uuid": "^8.2.0"
+    "uuid": "^14.0.0"
   }
 }
